@@ -11,7 +11,7 @@ export default function About() {
               <p className="item-title">BSc in Computer Science</p>
               <p>GPA: 3.47</p>
               <p className="muted">University: UOG</p>
-              <p className="muted">Graduation year: <span className="placeholder">[Add year]</span></p>
+              <p className="muted">Graduation year: 2022</p>
             </div>
             <div className="timeline-item">
               <p className="item-title">Grade 12 National Exam</p>
@@ -22,11 +22,11 @@ export default function About() {
             <h3>Work Experience</h3>
             <div className="timeline-item">
               <p className="item-title">ICT Teacher</p>
-              <p className="muted"><span className="placeholder">[School name]</span> · <span className="placeholder">[Dates]</span></p>
+              <p className="muted">Felege Tibeb Beata Lemariam Academy</p>
             </div>
             <div className="timeline-item">
               <p className="item-title">Secretary</p>
-              <p className="muted"><span className="placeholder">[Organization name]</span> · <span className="placeholder">[Dates]</span></p>
+              <p className="muted">Jantekel Sub City</p>
             </div>
           </article>
         </div>

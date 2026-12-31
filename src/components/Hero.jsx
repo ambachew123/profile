@@ -10,12 +10,11 @@ export default function Hero() {
         </div>
         <div className="hero-content">
           <p className="eyebrow">Computer Science Graduate</p>
-          <h1>Maru Ambachew</h1>
-          <div className="name-marquee group" aria-label="Maru Ambachew">
+          <div className="name-marquee group" aria-label="Erkab Skill">
             <div className="name-marquee-track">
               {[0, 1].map((copy) => (
                 <div className="name-marquee-copy" key={copy} aria-hidden={copy === 1}>
-                  <span>Maru Ambachew</span>
+                  <span>Erkab Skill</span>
                   <span className="name-marquee-dot" aria-hidden="true">◆</span>
                   <span>Full-Stack Developer</span>
                   <span className="name-marquee-dot" aria-hidden="true">◆</span>

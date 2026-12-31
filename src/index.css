@@ -50,7 +50,7 @@ button, input, textarea { font: inherit; }
 .name-marquee {
   position: relative;
   width: min(720px, 100%);
-  margin: -4px 0 18px;
+  margin: 12px 0 18px;
   overflow: hidden;
   border-block: 1px solid rgba(57, 213, 161, .16);
   background: rgba(13, 26, 42, .48);
@@ -72,8 +72,8 @@ button, input, textarea { font: inherit; }
   min-height: 42px;
   padding-right: 18px;
   color: #39d5a1;
-  font-size: 13px;
-  font-weight: 800;
+  font-size: 16px;
+  font-weight: 500;
   letter-spacing: .12em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -81,8 +81,8 @@ button, input, textarea { font: inherit; }
 .name-marquee-dot { color: #71879d; font-size: 8px; }
 .name-marquee:hover .name-marquee-track { animation-play-state: paused; }
 @keyframes name-marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
 }
 @media (prefers-reduced-motion: reduce) {
   .name-marquee-track { animation: none; }
@@ -139,6 +139,8 @@ button, input, textarea { font: inherit; }
   .profile-photo { width: 132px; height: 132px; margin: 0; border-radius: 18px; }
   .photo-note { margin-left: 2px; }
   .hero h1 { font-size: 48px; }
+  .name-marquee { margin-top: 8px; }
+  .name-marquee-copy { min-height: 38px; gap: 12px; font-size: 14px; }
   .hero-summary { font-size: 16px; }
   .personal-details { grid-template-columns: 1fr; gap: 12px; }
   .hero-actions { flex-direction: column; }
@@ -147,4 +149,20 @@ button, input, textarea { font: inherit; }
   .about-grid, .skills-grid, .projects-grid, .contact-grid { grid-template-columns: 1fr; }
   .contact-grid { gap: 36px; }
   .contact-details a, .contact-details div { grid-template-columns: 74px 1fr; }
+}
+
+@media (max-width: 480px) {
+  .container { width: calc(100% - 24px); }
+  .brand { font-size: 14px; }
+  .brand-mark { width: 34px; height: 34px; }
+  .hero { padding: 96px 0 48px; }
+  .profile-photo { width: 112px; height: 112px; }
+  .photo-note { display: none; }
+  .name-marquee-copy { min-height: 36px; font-size: 13px; letter-spacing: .08em; }
+  .hero-summary { font-size: 15px; line-height: 1.55; }
+  .panel { padding: 22px 18px; }
+  .section { padding: 56px 0; }
+  .section h2 { margin-bottom: 28px; font-size: 32px; }
+  .personal-details dd, .contact-details strong { font-size: 13px; }
+  .footer-inner { flex-direction: column; gap: 8px; }
 }
